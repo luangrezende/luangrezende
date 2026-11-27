@@ -1,21 +1,22 @@
 ### Luan Gomes
 
-Backend developer from Brazil, writing code professionally since 2016. I mostly write C# and .NET: APIs, AWS Lambda services, real-time features with SignalR, and the React front ends that sit on top of them.
+I build small open-source tools that put an AI assistant to work on real hobby setups: a sim racing rig, a Home Assistant dashboard, an OBS stream.
 
-The code from my job is private, so what you see here is what I build on my own time, and I only started putting it on GitHub regularly around 2022. Lately that means small AI experiments, like cars that learn a racetrack through evolution, a bot that plays Flappy Bird, and YOLO watching a swimming pool. I'm also a big sim racing fan, so some of it ends up in my rig.
+By day I'm a backend developer from Brazil (C#, .NET, AWS, React, writing code professionally since 2016). That code is private, so what you see here is what I build on my own time. I'm a big sim racing fan, so a lot of it ends up in my rig.
 
-A few I'd start with:
+Start here:
 
-- [simrig-mcp](https://github.com/luangrezende/simrig-mcp): MCP servers that let an AI assistant tune a sim racing rig (Assetto Corsa, CSP, Content Manager, Pimax VR, SimHub haptics) with a backup and undo for every change. It came with a [guide to eye-tracked foveated rendering in Assetto Corsa](https://github.com/luangrezende/simrig-mcp/blob/main/docs/assetto-corsa-csp-openxr-eye-tracked-vrs.md) that I couldn't find written anywhere else, and one on [tuning SimHub haptics](https://github.com/luangrezende/simrig-mcp/blob/main/docs/simhub-haptics-one-event-one-owner.md).
-- [claude-code-ha](https://github.com/luangrezende/claude-code-ha): what my Claude Code sessions are doing, on a Home Assistant dashboard (mine runs on an Echo Show): who's working, who's waiting for me, today's totals.
-- [obs-ndi-tools](https://github.com/luangrezende/obs-ndi-tools): small OBS helpers from my NDI webcam setup: restart a frozen source and measure audio/video lag with a clap test.
-- [arithmetic-calculator](https://github.com/luangrezende/arithmetic-calculator-operation-api): two .NET 8 Lambda services (users/JWT and operations) and a [React client](https://github.com/luangrezende/arithmetic-calculator-ui). The user service is [here](https://github.com/luangrezende/arithmetic-calculator-user-api).
-- [dotnet-signalr-chat-game-concept](https://github.com/luangrezende/dotnet-signalr-chat-game-concept): a chat room and a couple of multiplayer games over SignalR, no front-end framework. You can [play it](https://dotnet-signalr-chat-game-concept-develop.up.railway.app/).
-- [neural-network-circuit-game](https://github.com/luangrezende/neural-network-circuit-game): a genetic algorithm with no backprop. You can draw your own track, and there's a Windows build in the releases.
-- [fruit-recognition-net-ml](https://github.com/luangrezende/fruit-recognition-net-ml): transfer learning with ML.NET on fruit photos.
-- [piano-js](https://github.com/luangrezende/piano-js): a browser piano that plays songs from JSON sheets. [Try it](https://luangrezende.github.io/piano-js/).
-- [dungeon-scape-lua](https://github.com/luangrezende/dungeon-scape-lua): a small dungeon crawler in Lua for the TIC-80 fantasy console. Started in 2018, later rewritten with five levels, a sword, smarter goblins and a boss fight. [Play it](https://luangrezende.github.io/dungeon-scape-lua/).
+- [simrig-mcp](https://github.com/luangrezende/simrig-mcp): MCP servers that let an AI assistant tune a sim racing rig on Windows (Assetto Corsa, CSP, Content Manager, Pimax VR, SimHub haptics), with a backup and undo for every change. For sim racers who use Claude or another MCP client. On PyPI and in the official MCP registry. It came with a [guide to eye-tracked foveated rendering in Assetto Corsa](https://github.com/luangrezende/simrig-mcp/blob/main/docs/assetto-corsa-csp-openxr-eye-tracked-vrs.md) that I couldn't find written anywhere else, and one on [tuning SimHub haptics](https://github.com/luangrezende/simrig-mcp/blob/main/docs/simhub-haptics-one-event-one-owner.md).
+- [claude-code-ha](https://github.com/luangrezende/claude-code-ha): what your Claude Code sessions are doing, on a Home Assistant dashboard (mine runs on an Echo Show): who's working, who's waiting for you, today's totals. Local logs only, no credentials.
+- [obs-ndi-tools](https://github.com/luangrezende/obs-ndi-tools): small OBS helpers for webcam and NDI setups: restart a frozen source, measure audio/video lag with a clap test, and a tiny obs-websocket CLI.
+- [neural-network-circuit-game](https://github.com/luangrezende/neural-network-circuit-game): cars that learn a racetrack through a genetic algorithm, no backprop. Draw your own track; there's a Windows build in the releases.
 
-Stack I use day to day: C#, .NET, ASP.NET Core, EF Core, SQL Server, MySQL, AWS, Docker, GitHub Actions, React, TypeScript, Python.
+These four are the ones I maintain. Bug reports and ideas go in each repo's issues.
+
+Smaller things you can try in the browser: [piano-js](https://luangrezende.github.io/piano-js/) (a piano that plays songs from JSON sheets), [dungeon-scape-lua](https://luangrezende.github.io/dungeon-scape-lua/) (a TIC-80 dungeon crawler, started in 2018 and later rewritten with five levels and a boss fight) and a [SignalR chat room with multiplayer games](https://dotnet-signalr-chat-game-concept-develop.up.railway.app/) ([code](https://github.com/luangrezende/dotnet-signalr-chat-game-concept)).
+
+AI experiments I keep around but don't actively maintain: [neuro-bird](https://github.com/luangrezende/neuro-bird) (Flappy Bird learned through NEAT), [pool-monitoring-ai-python](https://github.com/luangrezende/pool-monitoring-ai-python) (YOLO watching a swimming pool) and [face-recognition](https://github.com/luangrezende/face-recognition) (webcam recognition with OpenCV and FAISS).
+
+On the .NET side: [arithmetic-calculator](https://github.com/luangrezende/arithmetic-calculator-operation-api), two .NET 8 Lambda services ([users/JWT](https://github.com/luangrezende/arithmetic-calculator-user-api) and operations) with a [React client](https://github.com/luangrezende/arithmetic-calculator-ui), and [fruit-recognition-net-ml](https://github.com/luangrezende/fruit-recognition-net-ml), transfer learning with ML.NET.
 
 I also wrote a [tutorial on Medium](https://medium.com/@luangrezende/como-criar-uma-api-rest-com-net-core-3-0-e-entity-framework-core-em-15-minutos-cc36e7ca6f2b) (in Portuguese) on building a REST API with .NET Core and EF Core.

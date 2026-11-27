@@ -11,6 +11,7 @@ A few I'd start with:
 - [neural-network-circuit-game](https://github.com/luangrezende/neural-network-circuit-game): a genetic algorithm with no backprop. You can draw your own track, and there's a Windows build in the releases.
 - [fruit-recognition-net-ml](https://github.com/luangrezende/fruit-recognition-net-ml): transfer learning with ML.NET on fruit photos.
 - [piano-js](https://github.com/luangrezende/piano-js): a browser piano that plays songs from JSON sheets. [Try it](https://luangrezende.github.io/piano-js/).
+- [dungeon-scape-lua](https://github.com/luangrezende/dungeon-scape-lua): a small dungeon crawler in Lua for the TIC-80 fantasy console. My first game, from 2018. [Play it](https://luangrezende.github.io/dungeon-scape-lua/).
 
 Stack I use day to day: C#, .NET, ASP.NET Core, EF Core, SQL Server, MySQL, AWS, Docker, GitHub Actions, React, TypeScript, Python.
 

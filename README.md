@@ -1,27 +1,17 @@
-# Hi, I'm Luan 👋
+### Luan Gomes
 
-Software Engineer from Brazil, focused on **backend development with .NET / C#**, cloud services on **AWS**, and web frontends with **React + TypeScript**. On the side, I explore **AI and computer vision** — neuroevolution, image classification and real-time video analysis.
+Backend developer from Brazil. I mostly write C# and .NET: APIs, AWS Lambda services, real-time features with SignalR, and the React front ends that sit on top of them.
 
-Most of my professional work lives in private repositories; the projects below are personal and study projects I keep public.
+The code from my job is private, so what you see here is what I build on my own time. Lately that means small AI experiments, like cars that learn a racetrack through evolution, a bot that plays Flappy Bird, and YOLO watching a swimming pool.
 
-### Tech I work with
+A few I'd start with:
 
-- **Backend:** C#, .NET 8, ASP.NET Core, Entity Framework Core, SignalR, REST APIs, Clean Architecture
-- **Cloud & DevOps:** AWS Lambda, Docker, GitHub Actions, Railway
-- **Frontend:** React, TypeScript, Tailwind CSS, Vite
-- **Data & AI:** Python, NumPy, OpenCV, YOLOv8, ML.NET, MySQL, SQL Server
+- [arithmetic-calculator](https://github.com/luangrezende/arithmetic-calculator-operation-api): two .NET 8 Lambda services (users/JWT and operations) and a [React client](https://github.com/luangrezende/arithmetic-calculator-ui). The user service is [here](https://github.com/luangrezende/arithmetic-calculator-user-api).
+- [dotnet-signalr-chat-game-concept](https://github.com/luangrezende/dotnet-signalr-chat-game-concept): a chat room and a couple of multiplayer games over SignalR, no front-end framework. You can [play it](https://dotnet-signalr-chat-game-concept-develop.up.railway.app/).
+- [neural-network-circuit-game](https://github.com/luangrezende/neural-network-circuit-game): a genetic algorithm with no backprop. You can draw your own track, and there's a Windows build in the releases.
+- [fruit-recognition-net-ml](https://github.com/luangrezende/fruit-recognition-net-ml): transfer learning with ML.NET on fruit photos.
+- [piano-js](https://github.com/luangrezende/piano-js): a browser piano that plays songs from JSON sheets. [Try it](https://piano-js-production.up.railway.app/).
 
-### Featured projects
+Stack I use day to day: C#, .NET, ASP.NET Core, EF Core, SQL Server, MySQL, AWS, Docker, GitHub Actions, React, TypeScript, Python.
 
-| Project | What it is | Stack |
-|---|---|---|
-| [arithmetic-calculator-operation-api](https://github.com/luangrezende/arithmetic-calculator-operation-api) · [user-api](https://github.com/luangrezende/arithmetic-calculator-user-api) · [ui](https://github.com/luangrezende/arithmetic-calculator-ui) | Distributed calculator: two serverless microservices (auth/JWT, credit-based operations) and a React client | .NET 8, AWS Lambda, MySQL, React, TS |
-| [dotnet-signalr-chat-game-concept](https://github.com/luangrezende/dotnet-signalr-chat-game-concept) | Real-time chat room and multiplayer mini-games — [live demo](https://dotnet-signalr-chat-game-concept-develop.up.railway.app/) | ASP.NET Core, SignalR, Docker |
-| [neural-network-circuit-game](https://github.com/luangrezende/neural-network-circuit-game) | Cars learn to drive a custom circuit via a genetic algorithm (no backprop), with track editor and Windows build | Python, NumPy, Matplotlib |
-| [fruit-recognition-net-ml](https://github.com/luangrezende/fruit-recognition-net-ml) | Image classification with transfer learning | C#, ML.NET |
-| [algorithm-visualizer](https://github.com/luangrezende/algorithm-visualizer) | Desktop app that animates classic sorting algorithms step by step | C#, .NET |
-| [piano-js](https://github.com/luangrezende/piano-js) | Browser piano with synthesized notes and JSON song playback — [live demo](https://piano-js-production.up.railway.app/) | JavaScript, CSS |
-
-### Writing
-
-- [How to build a REST API with .NET Core 3.0 and Entity Framework Core in 15 minutes](https://medium.com/@luangrezende/como-criar-uma-api-rest-com-net-core-3-0-e-entity-framework-core-em-15-minutos-cc36e7ca6f2b) (Portuguese, Medium)
+I also wrote a [tutorial on Medium](https://medium.com/@luangrezende/como-criar-uma-api-rest-com-net-core-3-0-e-entity-framework-core-em-15-minutos-cc36e7ca6f2b) (in Portuguese) on building a REST API with .NET Core and EF Core.

@@ -1,8 +1,8 @@
 ### Luan Gomes
 
-Backend developer from Brazil. I mostly write C# and .NET: APIs, AWS Lambda services, real-time features with SignalR, and the React front ends that sit on top of them.
+Backend developer from Brazil, writing code professionally since 2016. I mostly write C# and .NET: APIs, AWS Lambda services, real-time features with SignalR, and the React front ends that sit on top of them.
 
-The code from my job is private, so what you see here is what I build on my own time. Lately that means small AI experiments, like cars that learn a racetrack through evolution, a bot that plays Flappy Bird, and YOLO watching a swimming pool. I'm also a big sim racing fan, so some of it ends up in my rig.
+The code from my job is private, so what you see here is what I build on my own time, and I only started putting it on GitHub regularly around 2022. Lately that means small AI experiments, like cars that learn a racetrack through evolution, a bot that plays Flappy Bird, and YOLO watching a swimming pool. I'm also a big sim racing fan, so some of it ends up in my rig.
 
 A few I'd start with:
 

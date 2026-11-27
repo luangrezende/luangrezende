@@ -1,8 +1,8 @@
 ### Luan Gomes
 
-I build small open-source tools that put an AI assistant to work on real hobby setups: a sim racing rig, a Home Assistant dashboard, an OBS stream.
+Software engineer from Brazil with more than nine years of experience. I build all kinds of things, from professional tools to projects for my own hobbies.
 
-By day I'm a backend developer from Brazil (C#, .NET, AWS, React, writing code professionally since 2016). That code is private, so what you see here is what I build on my own time. I'm a big sim racing fan, so a lot of it ends up in my rig.
+Most of my work is backend in C# and .NET (APIs, AWS Lambda, SignalR, and the React front ends on top), and that code is private. What you see here is what I build on my own time, and lately a lot of it puts an AI assistant to work on a real setup: a sim racing rig, a Home Assistant dashboard, an OBS stream. I'm a big sim racing fan, so much of it ends up in my rig.
 
 Start here:
 

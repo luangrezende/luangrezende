@@ -10,7 +10,7 @@ A few I'd start with:
 - [dotnet-signalr-chat-game-concept](https://github.com/luangrezende/dotnet-signalr-chat-game-concept): a chat room and a couple of multiplayer games over SignalR, no front-end framework. You can [play it](https://dotnet-signalr-chat-game-concept-develop.up.railway.app/).
 - [neural-network-circuit-game](https://github.com/luangrezende/neural-network-circuit-game): a genetic algorithm with no backprop. You can draw your own track, and there's a Windows build in the releases.
 - [fruit-recognition-net-ml](https://github.com/luangrezende/fruit-recognition-net-ml): transfer learning with ML.NET on fruit photos.
-- [piano-js](https://github.com/luangrezende/piano-js): a browser piano that plays songs from JSON sheets. [Try it](https://piano-js-production.up.railway.app/).
+- [piano-js](https://github.com/luangrezende/piano-js): a browser piano that plays songs from JSON sheets. [Try it](https://luangrezende.github.io/piano-js/).
 
 Stack I use day to day: C#, .NET, ASP.NET Core, EF Core, SQL Server, MySQL, AWS, Docker, GitHub Actions, React, TypeScript, Python.
 

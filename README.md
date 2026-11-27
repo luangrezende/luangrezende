@@ -2,10 +2,11 @@
 
 Backend developer from Brazil. I mostly write C# and .NET: APIs, AWS Lambda services, real-time features with SignalR, and the React front ends that sit on top of them.
 
-The code from my job is private, so what you see here is what I build on my own time. Lately that means small AI experiments, like cars that learn a racetrack through evolution, a bot that plays Flappy Bird, and YOLO watching a swimming pool.
+The code from my job is private, so what you see here is what I build on my own time. Lately that means small AI experiments, like cars that learn a racetrack through evolution, a bot that plays Flappy Bird, and YOLO watching a swimming pool. I'm also a big sim racing fan, so some of it ends up in my rig.
 
 A few I'd start with:
 
+- [simrig-mcp](https://github.com/luangrezende/simrig-mcp): MCP servers that let an AI assistant tune a sim racing rig (Assetto Corsa, CSP, Content Manager, Pimax VR) with a backup and undo for every change. It came with a [guide to eye-tracked foveated rendering in Assetto Corsa](https://github.com/luangrezende/simrig-mcp/blob/main/docs/assetto-corsa-csp-openxr-eye-tracked-vrs.md) that I couldn't find written anywhere else.
 - [arithmetic-calculator](https://github.com/luangrezende/arithmetic-calculator-operation-api): two .NET 8 Lambda services (users/JWT and operations) and a [React client](https://github.com/luangrezende/arithmetic-calculator-ui). The user service is [here](https://github.com/luangrezende/arithmetic-calculator-user-api).
 - [dotnet-signalr-chat-game-concept](https://github.com/luangrezende/dotnet-signalr-chat-game-concept): a chat room and a couple of multiplayer games over SignalR, no front-end framework. You can [play it](https://dotnet-signalr-chat-game-concept-develop.up.railway.app/).
 - [neural-network-circuit-game](https://github.com/luangrezende/neural-network-circuit-game): a genetic algorithm with no backprop. You can draw your own track, and there's a Windows build in the releases.

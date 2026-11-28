@@ -22,6 +22,12 @@ What you see here is what I build on my own time, lately with AI: tools for my s
 <!-- releases ends -->
 
 <!-- medium starts -->
+#### Writing on Medium
+- [AWS Certified AI Practitioner: Guia de Recursos Gratuitos e Estudo Contínuo](https://medium.com/@luangrezende/aws-certified-ai-practitioner-um-guia-com-recursos-gratuitos-e-estudo-cont%C3%ADnuo-543db3b7cbe3) <sub>2024-12-16</sub>
+- [Otimizar performance de uma API REST: Estratégias e Melhores Práticas](https://medium.com/@luangrezende/otimizando-a-performance-de-uma-api-rest-estrat%C3%A9gias-e-melhores-pr%C3%A1ticas-4d86fbac8ce0) <sub>2023-12-27</sub>
+- [Design Patterns: Estratégias para Construir Software Eficiente](https://medium.com/@luangrezende/design-patterns-estrat%C3%A9gias-para-construir-software-eficiente-ed91f7fcf9ff) <sub>2023-12-20</sub>
+- [O que é injeção de dependência na POO?](https://medium.com/@luangrezende/o-que-%C3%A9-inje%C3%A7%C3%A3o-de-depend%C3%AAncia-na-poo-9e68e4e073ad) <sub>2023-12-20</sub>
+- [FOMO: Liberte-se das Amarras Digitais para uma Vida Plena](https://medium.com/@luangrezende/fomo-liberte-se-das-amarras-digitais-para-uma-vida-plena-a344cb2a81d0) <sub>2023-12-20</sub>
 <!-- medium ends -->
 
 <sub>The lists above update themselves every few hours via [a GitHub Action](.github/workflows/update-readme.yml).</sub>

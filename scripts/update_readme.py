@@ -19,9 +19,9 @@ MEDIUM_USER = os.environ.get("MEDIUM_USER", "").lstrip("@")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 README = Path(__file__).resolve().parent.parent / "README.md"
 
-RECENT_LIMIT = 4
-RELEASES_LIMIT = 5
-POSTS_LIMIT = 5
+RECENT_LIMIT = 3
+RELEASES_LIMIT = 3
+POSTS_LIMIT = 3
 
 
 def fetch(url, accept="application/vnd.github+json"):
@@ -52,9 +52,8 @@ def own_repos():
 def recent_section(repos):
     lines = []
     for r in repos[:RECENT_LIMIT]:
-        desc = f" — {r['description']}" if r.get("description") else ""
         lines.append(
-            f"- [{r['name']}]({r['html_url']}){desc} <sub>{day(r['pushed_at'])}</sub>"
+            f"- [{r['name']}]({r['html_url']}) <sub>{day(r['pushed_at'])}</sub>"
         )
     return "\n".join(lines)
 

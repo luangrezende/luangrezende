@@ -49,13 +49,29 @@ def own_repos():
     ]
 
 
+# Commits that only tidy a repo (README, licence, CI) do not count as working on it.
+HOUSEKEEPING = re.compile(r"^(docs|chore|ci|style)(\([^)]*\))?!?:")
+
+
+def last_work(repo):
+    """Date of the newest commit that is not housekeeping, or None."""
+    for c in gh(f"repos/{USER}/{repo['name']}/commits?per_page=30"):
+        if not HOUSEKEEPING.match(c["commit"]["message"]):
+            return c["commit"]["committer"]["date"]
+    return None
+
+
 def recent_section(repos):
-    lines = []
-    for r in repos[:RECENT_LIMIT]:
-        lines.append(
-            f"- [{r['name']}]({r['html_url']}) <sub>{day(r['pushed_at'])}</sub>"
-        )
-    return "\n".join(lines)
+    worked = []
+    for r in repos:
+        when = last_work(r)
+        if when:
+            worked.append((when, r["name"], r["html_url"]))
+    worked.sort(reverse=True)
+    return "\n".join(
+        f"- [{name}]({url}) <sub>{day(when)}</sub>"
+        for when, name, url in worked[:RECENT_LIMIT]
+    )
 
 
 def releases_section(repos):

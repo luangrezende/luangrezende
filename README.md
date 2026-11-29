@@ -13,7 +13,7 @@ What you see here is what I build on my own time, lately with AI: neural network
 
 #### Latest releases
 <!-- releases starts -->
-- [neural-network-circuit-game v1.1.0](https://github.com/luangrezende/neural-network-circuit-game/releases/tag/v1.1.0) <sub>2026-11-27</sub>
+- [neural-network-circuit-game v2.0.1](https://github.com/luangrezende/neural-network-circuit-game/releases/tag/v2.0.1) <sub>2026-11-29</sub>
 - [obs-ndi-tools v0.1.0](https://github.com/luangrezende/obs-ndi-tools/releases/tag/v0.1.0) <sub>2026-11-27</sub>
 - [claude-code-ha v0.1.0](https://github.com/luangrezende/claude-code-ha/releases/tag/v0.1.0) <sub>2026-11-27</sub>
 <!-- releases ends -->

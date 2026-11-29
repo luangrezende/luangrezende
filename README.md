@@ -20,7 +20,7 @@ What you see here is what I build on my own time, lately with AI: neural network
 
 <!-- medium starts -->
 #### Writing on Medium
+- [From 120 duplicate operations a month to 8: making Kafka consumers idempotent](https://medium.com/@luangrezende/from-120-duplicate-operations-a-month-to-8-making-kafka-consumers-idempotent-4cb0629db2b5) <sub>2026-11-29</sub>
 - [I built an AI race engineer for my sim rig's settings](https://medium.com/@luangrezende/i-built-an-ai-race-engineer-for-my-sim-rigs-settings-7d38421d1dd1) <sub>2026-11-29</sub>
 - [I turned a JBL speaker into a bass shaker for my sim rig](https://medium.com/@luangrezende/i-turned-a-jbl-speaker-into-a-bass-shaker-for-my-sim-rig-bde93e685068) <sub>2026-11-29</sub>
-- [80 carros aprendendo a dirigir sem backpropagation](https://medium.com/@luangrezende/80-carros-aprendendo-a-dirigir-sem-backpropagation-473acc123839) <sub>2026-11-28</sub>
 <!-- medium ends -->

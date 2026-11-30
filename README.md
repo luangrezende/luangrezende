@@ -40,10 +40,10 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/luangrezende/drivemedic"><img src="assets/drivemedic.gif" alt="DriveMedic diagnosing the PC, checking disk health, testing speed and cleaning up" width="100%"></a>
-      <h4><a href="https://github.com/luangrezende/drivemedic">drivemedic</a></h4>
-      Windows PC tool: diagnoses errors, crashes and anomalies, plus disk health, speed test, optimization and cleanup with a local AI. C#.<br>
-      <sub><a href="https://github.com/luangrezende/drivemedic/releases/latest">Download for Windows</a></sub>
+      <a href="https://github.com/luangrezende/overtune"><img src="assets/overtune.gif" alt="Overtune showing the dashboard, diagnostics, tweaks and disk health" width="100%"></a>
+      <h4><a href="https://github.com/luangrezende/overtune">overtune</a></h4>
+      Windows PC tuning tool: diagnoses errors and crashes, live monitor, performance and privacy tweaks, app removal, updates, disk health and cleanup with a local AI. C#.<br>
+      <sub><a href="https://github.com/luangrezende/overtune/releases/latest">Download for Windows</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/luangrezende/claude-code-ha"><img src="assets/claude-code-ha.png" alt="Wall screen: sessions waiting for you, output tokens per hour and live Claude Code sessions" width="100%"></a>
@@ -84,7 +84,7 @@
 
 #### Recently working on
 <!-- recent starts -->
-- [drivemedic](https://github.com/luangrezende/drivemedic) <sub>2026-11-30</sub>
+- [overtune](https://github.com/luangrezende/overtune) <sub>2026-11-30</sub>
 - [claude-code-ha](https://github.com/luangrezende/claude-code-ha) <sub>2026-11-30</sub>
 - [pool-monitoring-ai-python](https://github.com/luangrezende/pool-monitoring-ai-python) <sub>2026-11-30</sub>
 <!-- recent ends -->
@@ -94,7 +94,7 @@
 
 #### Latest releases
 <!-- releases starts -->
-- [drivemedic v2.3.0](https://github.com/luangrezende/drivemedic/releases/tag/v2.3.0) <sub>2026-11-30</sub>
+- [drivemedic v2.3.0](https://github.com/luangrezende/overtune/releases/tag/v2.3.0) <sub>2026-11-30</sub>
 - [claude-code-ha v0.2.0](https://github.com/luangrezende/claude-code-ha/releases/tag/v0.2.0) <sub>2026-11-30</sub>
 - [simrig-mcp v0.5.1](https://github.com/luangrezende/simrig-mcp/releases/tag/v0.5.1) <sub>2026-11-30</sub>
 <!-- releases ends -->

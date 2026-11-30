@@ -40,7 +40,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/luangrezende/drivemedic"><img src="assets/drivemedic.png" alt="Disk health screen of DriveMedic" width="100%"></a>
+      <a href="https://github.com/luangrezende/drivemedic"><img src="assets/drivemedic.gif" alt="DriveMedic checking disk health, testing speed and cleaning up" width="100%"></a>
       <h4><a href="https://github.com/luangrezende/drivemedic">drivemedic</a></h4>
       Windows disk and SSD tool: S.M.A.R.T. health, speed test, optimization, space map and cleanup with a local AI. C#.<br>
       <sub><a href="https://github.com/luangrezende/drivemedic/releases/latest">Download for Windows</a></sub>

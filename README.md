@@ -68,10 +68,10 @@
       <sub><a href="https://github.com/luangrezende/overtune/releases/latest">Download for Windows</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/luangrezende/claude-code-ha"><img src="assets/claude-code-ha.png" alt="Wall screen: sessions waiting for you, output tokens per hour and live Claude Code sessions" width="100%"></a>
-      <h4><a href="https://github.com/luangrezende/claude-code-ha">claude-code-ha</a></h4>
-      A Home Assistant wall screen that shows which Claude Code session, on any of my PCs, is waiting for me. Local files only.<br>
-      <sub><a href="https://github.com/luangrezende/claude-code-ha/releases/latest">Latest release</a></sub>
+      <a href="https://github.com/luangrezende/rainbow-gradient"><img src="assets/rainbow-gradient.png" alt="Two-player Super Mario Kart race: the AI rival drives the bottom screen, next to what its network sees" width="100%"></a>
+      <h4><a href="https://github.com/luangrezende/rainbow-gradient">Rainbow Gradient</a></h4>
+      An AI rival that learns Super Mario Kart from the pixels alone with reinforcement learning, then races you in 2-player mode on a real emulator. Python, PyTorch, .NET.<br>
+      <sub><a href="https://github.com/luangrezende/rainbow-gradient#o-app">Screenshots</a> · <a href="https://github.com/luangrezende/rainbow-gradient#como-funciona">How it works</a></sub>
     </td>
   </tr>
   <tr>
@@ -95,6 +95,7 @@
 | Area | Projects |
 | --- | --- |
 | 🧠 AI and vision | [face-recognition](https://github.com/luangrezende/face-recognition) (OpenCV + FAISS, real time) · [fruit-recognition-net-ml](https://github.com/luangrezende/fruit-recognition-net-ml) (ML.NET transfer learning) |
+| 🛠️ Dev tools | [claude-code-ha](https://github.com/luangrezende/claude-code-ha) (Home Assistant wall screen showing which Claude Code session is waiting for you) |
 | 🏎️ Sim racing and streaming | [simrig-mcp](https://github.com/luangrezende/simrig-mcp) (MCP servers for Assetto Corsa and Pimax VR) · [obs-ndi-tools](https://github.com/luangrezende/obs-ndi-tools) (OBS helpers for webcam and NDI) |
 | ☁️ Backend and web | [arithmetic-calculator](https://github.com/luangrezende/arithmetic-calculator-ui): React UI + two .NET 8 AWS Lambda APIs ([users](https://github.com/luangrezende/arithmetic-calculator-user-api), [operations](https://github.com/luangrezende/arithmetic-calculator-operation-api)) · [dotnet-signalr-chat-game-concept](https://github.com/luangrezende/dotnet-signalr-chat-game-concept) (real-time chat and games, [live](https://dotnet-signalr-chat-game-concept-develop.up.railway.app/)) |
 | 🎮 Games | [dungeon-scape-lua](https://github.com/luangrezende/dungeon-scape-lua) (TIC-80 dungeon crawler with five levels and a boss, [play](https://luangrezende.github.io/dungeon-scape-lua/)) |

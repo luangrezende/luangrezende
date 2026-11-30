@@ -99,35 +99,3 @@
 | ☁️ Backend and web | [arithmetic-calculator](https://github.com/luangrezende/arithmetic-calculator-ui): React UI + two .NET 8 AWS Lambda APIs ([users](https://github.com/luangrezende/arithmetic-calculator-user-api), [operations](https://github.com/luangrezende/arithmetic-calculator-operation-api)) · [dotnet-signalr-chat-game-concept](https://github.com/luangrezende/dotnet-signalr-chat-game-concept) (real-time chat and games, [live](https://dotnet-signalr-chat-game-concept-develop.up.railway.app/)) |
 | 🎮 Games | [dungeon-scape-lua](https://github.com/luangrezende/dungeon-scape-lua) (TIC-80 dungeon crawler with five levels and a boss, [play](https://luangrezende.github.io/dungeon-scape-lua/)) |
 | 📚 Practice | [interview-algorithms](https://github.com/luangrezende/interview-algorithms) (C# and Python) |
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-#### Recently working on
-<!-- recent starts -->
-- [overtune](https://github.com/luangrezende/overtune) <sub>2026-11-30</sub>
-- [claude-code-ha](https://github.com/luangrezende/claude-code-ha) <sub>2026-11-30</sub>
-- [pool-monitoring-ai-python](https://github.com/luangrezende/pool-monitoring-ai-python) <sub>2026-11-30</sub>
-<!-- recent ends -->
-
-  </td>
-    <td width="50%" valign="top">
-
-#### Latest releases
-<!-- releases starts -->
-- [drivemedic v2.3.0](https://github.com/luangrezende/overtune/releases/tag/v2.3.0) <sub>2026-11-30</sub>
-- [claude-code-ha v0.2.0](https://github.com/luangrezende/claude-code-ha/releases/tag/v0.2.0) <sub>2026-11-30</sub>
-- [simrig-mcp v0.5.1](https://github.com/luangrezende/simrig-mcp/releases/tag/v0.5.1) <sub>2026-11-30</sub>
-<!-- releases ends -->
-
-  </td>
-  </tr>
-</table>
-
-<!-- medium starts -->
-#### Writing on Medium
-- [10 algoritmos de ordenação numa corrida justa, e A* contra Dijkstra num labirinto com lama](https://medium.com/@luangrezende/10-algoritmos-de-ordena%C3%A7%C3%A3o-numa-corrida-justa-e-a-contra-dijkstra-num-labirinto-com-lama-4ad9bfc81f17) <sub>2026-11-30</sub>
-- [Cutting a monthly AWS bill from $20K to $6K: notes from an EC2-to-Lambda migration](https://medium.com/@luangrezende/cutting-a-monthly-aws-bill-from-20k-to-6k-notes-from-an-ec2-to-lambda-migration-edbb71509d3b) <sub>2026-11-30</sub>
-- [From 120 duplicate operations a month to 8: making Kafka consumers idempotent](https://medium.com/@luangrezende/from-120-duplicate-operations-a-month-to-8-making-kafka-consumers-idempotent-4cb0629db2b5) <sub>2026-11-29</sub>
-<!-- medium ends -->

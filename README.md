@@ -46,7 +46,7 @@
       <sub><a href="https://github.com/luangrezende/drivemedic/releases/latest">Download for Windows</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/luangrezende/claude-code-ha"><img src="assets/claude-code-ha.png" alt="Wall screen listing Claude Code sessions" width="100%"></a>
+      <a href="https://github.com/luangrezende/claude-code-ha"><img src="assets/claude-code-ha.png" alt="Wall screen: sessions waiting for you, output tokens per hour and live Claude Code sessions" width="100%"></a>
       <h4><a href="https://github.com/luangrezende/claude-code-ha">claude-code-ha</a></h4>
       A Home Assistant wall screen that shows which Claude Code session, on any of my PCs, is waiting for me. Local files only.<br>
       <sub><a href="https://github.com/luangrezende/claude-code-ha/releases/latest">Latest release</a></sub>

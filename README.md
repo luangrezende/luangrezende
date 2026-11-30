@@ -54,10 +54,10 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://luangrezende.github.io/dungeon-scape-lua/"><img src="assets/dungeon-scape-lua.png" alt="Pixel-art dungeon level" width="100%"></a>
-      <h4><a href="https://github.com/luangrezende/dungeon-scape-lua">dungeon-scape-lua</a></h4>
-      A small dungeon crawler for the TIC-80 fantasy console: five levels, sword fights, spike traps and a boss. Lua.<br>
-      <sub><a href="https://luangrezende.github.io/dungeon-scape-lua/">Play in the browser</a></sub>
+      <a href="https://github.com/luangrezende/pool-monitoring-ai-python"><img src="assets/poolguard.gif" alt="A man walks to a backyard pool and dives in; the pool zone turns red and the alarm turns on" width="100%"></a>
+      <h4><a href="https://github.com/luangrezende/pool-monitoring-ai-python">PoolGuard</a></h4>
+      A fixed camera watches a home pool and raises an alarm when a person or a dog gets into the water. YOLO, tested on real and synthetic footage. Python.<br>
+      <sub><a href="https://github.com/luangrezende/pool-monitoring-ai-python#quick-start">Quick start</a> · <a href="https://github.com/luangrezende/pool-monitoring-ai-python/blob/main/docs/testing.md">Test results</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://luangrezende.github.io/piano-js/"><img src="assets/piano-js.png" alt="Browser piano keyboard" width="100%"></a>
@@ -72,9 +72,10 @@
 
 | Area | Projects |
 | --- | --- |
-| 🧠 AI and vision | [face-recognition](https://github.com/luangrezende/face-recognition) (OpenCV + FAISS, real time) · [pool-monitoring-ai-python](https://github.com/luangrezende/pool-monitoring-ai-python) (YOLO tracking) · [fruit-recognition-net-ml](https://github.com/luangrezende/fruit-recognition-net-ml) (ML.NET transfer learning) |
+| 🧠 AI and vision | [face-recognition](https://github.com/luangrezende/face-recognition) (OpenCV + FAISS, real time) · [fruit-recognition-net-ml](https://github.com/luangrezende/fruit-recognition-net-ml) (ML.NET transfer learning) |
 | 🏎️ Sim racing and streaming | [simrig-mcp](https://github.com/luangrezende/simrig-mcp) (MCP servers for Assetto Corsa and Pimax VR) · [obs-ndi-tools](https://github.com/luangrezende/obs-ndi-tools) (OBS helpers for webcam and NDI) |
 | ☁️ Backend and web | [arithmetic-calculator](https://github.com/luangrezende/arithmetic-calculator-ui): React UI + two .NET 8 AWS Lambda APIs ([users](https://github.com/luangrezende/arithmetic-calculator-user-api), [operations](https://github.com/luangrezende/arithmetic-calculator-operation-api)) · [dotnet-signalr-chat-game-concept](https://github.com/luangrezende/dotnet-signalr-chat-game-concept) (real-time chat and games, [live](https://dotnet-signalr-chat-game-concept-develop.up.railway.app/)) |
+| 🎮 Games | [dungeon-scape-lua](https://github.com/luangrezende/dungeon-scape-lua) (TIC-80 dungeon crawler with five levels and a boss, [play](https://luangrezende.github.io/dungeon-scape-lua/)) |
 | 📚 Practice | [interview-algorithms](https://github.com/luangrezende/interview-algorithms) (C# and Python) |
 
 <table>
@@ -83,9 +84,9 @@
 
 #### Recently working on
 <!-- recent starts -->
+- [claude-code-ha](https://github.com/luangrezende/claude-code-ha) <sub>2026-11-30</sub>
 - [drivemedic](https://github.com/luangrezende/drivemedic) <sub>2026-11-30</sub>
-- [algorithm-visualizer](https://github.com/luangrezende/algorithm-visualizer) <sub>2026-11-30</sub>
-- [simrig-mcp](https://github.com/luangrezende/simrig-mcp) <sub>2026-11-30</sub>
+- [pool-monitoring-ai-python](https://github.com/luangrezende/pool-monitoring-ai-python) <sub>2026-11-30</sub>
 <!-- recent ends -->
 
   </td>
@@ -93,7 +94,7 @@
 
 #### Latest releases
 <!-- releases starts -->
-- [drivemedic v2.0.0](https://github.com/luangrezende/drivemedic/releases/tag/v2.0.0) <sub>2026-11-30</sub>
+- [drivemedic v2.1.0](https://github.com/luangrezende/drivemedic/releases/tag/v2.1.0) <sub>2026-11-30</sub>
 - [simrig-mcp v0.5.1](https://github.com/luangrezende/simrig-mcp/releases/tag/v0.5.1) <sub>2026-11-30</sub>
 - [neural-network-circuit-game v2.0.1](https://github.com/luangrezende/neural-network-circuit-game/releases/tag/v2.0.1) <sub>2026-11-29</sub>
 <!-- releases ends -->

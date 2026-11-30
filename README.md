@@ -84,8 +84,8 @@
 
 #### Recently working on
 <!-- recent starts -->
-- [claude-code-ha](https://github.com/luangrezende/claude-code-ha) <sub>2026-11-30</sub>
 - [drivemedic](https://github.com/luangrezende/drivemedic) <sub>2026-11-30</sub>
+- [claude-code-ha](https://github.com/luangrezende/claude-code-ha) <sub>2026-11-30</sub>
 - [pool-monitoring-ai-python](https://github.com/luangrezende/pool-monitoring-ai-python) <sub>2026-11-30</sub>
 <!-- recent ends -->
 
@@ -94,9 +94,9 @@
 
 #### Latest releases
 <!-- releases starts -->
-- [drivemedic v2.1.0](https://github.com/luangrezende/drivemedic/releases/tag/v2.1.0) <sub>2026-11-30</sub>
+- [drivemedic v2.3.0](https://github.com/luangrezende/drivemedic/releases/tag/v2.3.0) <sub>2026-11-30</sub>
+- [claude-code-ha v0.2.0](https://github.com/luangrezende/claude-code-ha/releases/tag/v0.2.0) <sub>2026-11-30</sub>
 - [simrig-mcp v0.5.1](https://github.com/luangrezende/simrig-mcp/releases/tag/v0.5.1) <sub>2026-11-30</sub>
-- [neural-network-circuit-game v2.0.1](https://github.com/luangrezende/neural-network-circuit-game/releases/tag/v2.0.1) <sub>2026-11-29</sub>
 <!-- releases ends -->
 
   </td>

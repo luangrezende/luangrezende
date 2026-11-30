@@ -40,10 +40,10 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/luangrezende/pc-cleaner"><img src="assets/pc-cleaner.png" alt="Disk health screen of PC Cleaner" width="100%"></a>
-      <h4><a href="https://github.com/luangrezende/pc-cleaner">pc-cleaner</a></h4>
+      <a href="https://github.com/luangrezende/drivemedic"><img src="assets/drivemedic.png" alt="Disk health screen of DriveMedic" width="100%"></a>
+      <h4><a href="https://github.com/luangrezende/drivemedic">drivemedic</a></h4>
       Windows disk and SSD tool: S.M.A.R.T. health, speed test, optimization, space map and cleanup with a local AI. C#.<br>
-      <sub><a href="https://github.com/luangrezende/pc-cleaner/releases/latest">Download for Windows</a></sub>
+      <sub><a href="https://github.com/luangrezende/drivemedic/releases/latest">Download for Windows</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/luangrezende/claude-code-ha"><img src="assets/claude-code-ha.png" alt="Wall screen listing Claude Code sessions" width="100%"></a>
@@ -83,7 +83,7 @@
 
 #### Recently working on
 <!-- recent starts -->
-- [pc-cleaner](https://github.com/luangrezende/pc-cleaner) <sub>2026-11-30</sub>
+- [drivemedic](https://github.com/luangrezende/drivemedic) <sub>2026-11-30</sub>
 - [algorithm-visualizer](https://github.com/luangrezende/algorithm-visualizer) <sub>2026-11-30</sub>
 - [simrig-mcp](https://github.com/luangrezende/simrig-mcp) <sub>2026-11-30</sub>
 <!-- recent ends -->
@@ -93,7 +93,7 @@
 
 #### Latest releases
 <!-- releases starts -->
-- [pc-cleaner v2.0.0](https://github.com/luangrezende/pc-cleaner/releases/tag/v2.0.0) <sub>2026-11-30</sub>
+- [drivemedic v2.0.0](https://github.com/luangrezende/drivemedic/releases/tag/v2.0.0) <sub>2026-11-30</sub>
 - [simrig-mcp v0.5.1](https://github.com/luangrezende/simrig-mcp/releases/tag/v0.5.1) <sub>2026-11-30</sub>
 - [neural-network-circuit-game v2.0.1](https://github.com/luangrezende/neural-network-circuit-game/releases/tag/v2.0.1) <sub>2026-11-29</sub>
 <!-- releases ends -->

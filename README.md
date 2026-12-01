@@ -39,7 +39,7 @@
       <a href="https://github.com/luangrezende/rainbow-gradient"><img src="assets/rainbow-gradient.png" alt="Two-player Super Mario Kart race: the AI rival drives the bottom screen, next to what its network sees" width="100%"></a>
       <h4><a href="https://github.com/luangrezende/rainbow-gradient">Rainbow Gradient</a></h4>
       An AI rival that learns Super Mario Kart from the pixels alone with reinforcement learning, then races you in 2-player mode on a real emulator. Python, PyTorch, .NET.<br>
-      <sub><a href="https://github.com/luangrezende/rainbow-gradient#o-app">Screenshots</a> · <a href="https://github.com/luangrezende/rainbow-gradient#como-funciona">How it works</a></sub>
+      <sub><a href="https://github.com/luangrezende/rainbow-gradient#the-app">Screenshots</a> · <a href="https://github.com/luangrezende/rainbow-gradient#how-it-works">How it works</a></sub>
     </td>
   </tr>
   <tr>

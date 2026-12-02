@@ -19,13 +19,13 @@
       <a href="https://github.com/luangrezende/neural-network-circuit-game"><img src="assets/neural-network-circuit-game.gif" alt="80 cars learning to drive Interlagos" width="100%"></a>
       <h4><a href="https://github.com/luangrezende/neural-network-circuit-game">neural-network-circuit-game</a></h4>
       80 cars learn to drive Interlagos, or a track you draw, with a genetic algorithm and no deep-learning framework. Python and NumPy.<br>
-      <sub><a href="https://github.com/luangrezende/neural-network-circuit-game/releases/latest">Download for Windows</a> · <a href="https://youtu.be/ke1AmvCESNs">Video</a> · <a href="https://medium.com/@luangrezende/80-carros-aprendendo-a-dirigir-sem-backpropagation-473acc123839">Article</a></sub>
+      <sub><a href="https://github.com/luangrezende/neural-network-circuit-game/releases/latest">Download for Windows</a> · <a href="https://youtu.be/ke1AmvCESNs">Video</a> · <a href="https://medium.com/@luangrezende/80-cars-learning-to-drive-without-backpropagation-1d2c3d0c6bf9">Article</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://luangrezende.github.io/algorithm-visualizer/"><img src="assets/algorithm-visualizer.gif" alt="Sorting algorithms racing side by side" width="100%"></a>
       <h4><a href="https://github.com/luangrezende/algorithm-visualizer">algorithm-visualizer</a></h4>
       10 sorting algorithms in a fair race, with sound, plus A*, Dijkstra and BFS on generated mazes. C# in the browser with Blazor WebAssembly.<br>
-      <sub><a href="https://luangrezende.github.io/algorithm-visualizer/">Live demo</a> · <a href="https://youtu.be/NqOF6sP0tV0">Video</a> · <a href="https://medium.com/@luangrezende/10-algoritmos-de-ordena%C3%A7%C3%A3o-numa-corrida-justa-e-a-contra-dijkstra-num-labirinto-com-lama-4ad9bfc81f17">Article</a></sub>
+      <sub><a href="https://luangrezende.github.io/algorithm-visualizer/">Live demo</a> · <a href="https://youtu.be/NqOF6sP0tV0">Video</a> · <a href="https://medium.com/@luangrezende/10-sorting-algorithms-in-a-fair-race-and-a-vs-dijkstra-in-a-maze-with-mud-1ff7893ae259">Article</a></sub>
     </td>
   </tr>
   <tr>

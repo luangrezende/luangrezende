@@ -36,10 +36,10 @@
       <sub><a href="https://github.com/luangrezende/overtune/releases/latest">Download for Windows</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/luangrezende/rainbow-gradient"><img src="assets/rainbow-gradient.png" alt="Two-player Super Mario Kart race: the AI rival drives the bottom screen, next to what its network sees" width="100%"></a>
-      <h4><a href="https://github.com/luangrezende/rainbow-gradient">Rainbow Gradient</a></h4>
-      An AI rival that learns Super Mario Kart from the pixels alone with reinforcement learning, then races you in 2-player mode on a real emulator. Python, PyTorch, .NET.<br>
-      <sub><a href="https://github.com/luangrezende/rainbow-gradient#the-app">Screenshots</a> · <a href="https://github.com/luangrezende/rainbow-gradient#how-it-works">How it works</a></sub>
+      <a href="https://github.com/luangrezende/snes-gym"><img src="assets/snes-gym.jpg" alt="Twelve Donkey Kong Country emulators training at once, with attempts, steps per second and progress on top" width="100%"></a>
+      <h4><a href="https://github.com/luangrezende/snes-gym">SNES Gym</a></h4>
+      Neural networks that learn SNES games from the pixels alone with reinforcement learning, on a real emulator: a Donkey Kong Country level campaign and a Super Mario Kart rival you can race. Rewards change live while it trains. Python, PyTorch, .NET.<br>
+      <sub><a href="https://github.com/luangrezende/snes-gym#quick-start">Quick start</a> · <a href="https://github.com/luangrezende/snes-gym#how-it-works">How it works</a></sub>
     </td>
   </tr>
   <tr>

@@ -1,16 +1,8 @@
 <h2 align="center">Hi, I'm Luan 👋</h2>
 
 <p align="center">
-  I’m a senior software engineer from Brazil with over nine years of experience building backend services and distributed systems, mostly with <b>C# and .NET</b> on <b>AWS</b>.
-</p>
-
-<p align="center">
-  I’m into sim racing and retro games, and both have a way of turning into coding projects.
-  I’ve watched 80 virtual cars learn their way around Interlagos and trained a neural network to play <em>Donkey Kong Country</em> using only the pixels on the screen.
-</p>
-
-<p align="center">
-  I also tinker with home automation. My Echo Show doubles as a Home Assistant dashboard where I can check my Claude Code and Codex usage at a glance.
+  I turn ideas into code.<br>
+  Sometimes I build something I wish existed. Other times, I just want to see if I can.
 </p>
 
 <p align="center">

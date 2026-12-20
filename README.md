@@ -21,9 +21,9 @@
       <sub><a href="https://github.com/luangrezende/neural-network-circuit-game/releases/latest">Download for Windows</a> · <a href="https://youtu.be/ke1AmvCESNs">Video</a> · <a href="https://medium.com/@luangrezende/80-cars-learning-to-drive-without-backpropagation-1d2c3d0c6bf9">Article</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://luangrezende.github.io/algorithm-visualizer/"><img src="assets/algorithm-visualizer.gif" alt="Sorting algorithms racing side by side" width="100%"></a>
+      <a href="https://luangrezende.github.io/algorithm-visualizer/"><img src="assets/algorithm-visualizer.gif" alt="Six sorting algorithms rearrange bars, four searches solve the same maze, and four more sorts arrange colored rings" width="100%"></a>
       <h4><a href="https://github.com/luangrezende/algorithm-visualizer">algorithm-visualizer</a></h4>
-      10 sorting algorithms in a fair race, with sound, plus A*, Dijkstra and BFS on generated mazes. C# in the browser with Blazor WebAssembly.<br>
+      Watch 10 sorting algorithms race with bars and color wheels. Then compare how many cells A*, Dijkstra, BFS and Greedy Best-First visit to solve the same maze.<br>
       <sub><a href="https://luangrezende.github.io/algorithm-visualizer/">Live demo</a> · <a href="https://youtu.be/NqOF6sP0tV0">Video</a> · <a href="https://medium.com/@luangrezende/10-sorting-algorithms-in-a-fair-race-and-a-vs-dijkstra-in-a-maze-with-mud-1ff7893ae259">Article</a></sub>
     </td>
   </tr>

@@ -1,9 +1,16 @@
 <h2 align="center">Hi, I'm Luan 👋</h2>
 
 <p align="center">
-  Software engineer from Brazil, 9+ years building backends in <b>C# / .NET</b> on <b>AWS</b>, with <b>React</b> on the front.<br>
-  That work is private. Here is what I build on my own time: AI that learns to drive, algorithms you can watch,
-  computer vision, desktop tools and small games.
+  I’m a senior software engineer from Brazil with over nine years of experience building backend services and distributed systems, mostly with <b>C# and .NET</b> on <b>AWS</b>.
+</p>
+
+<p align="center">
+  I’m into sim racing and retro games, and both have a way of turning into coding projects.
+  I’ve watched 80 virtual cars learn their way around Interlagos and trained a neural network to play <em>Donkey Kong Country</em> using only the pixels on the screen.
+</p>
+
+<p align="center">
+  I also tinker with home automation. My Echo Show doubles as a Home Assistant dashboard where I can check my Claude Code and Codex usage at a glance.
 </p>
 
 <p align="center">

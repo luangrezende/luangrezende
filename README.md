@@ -35,10 +35,10 @@
       <sub><a href="https://github.com/luangrezende/agent-dashboard-ha#quick-start">Quick start</a> · <a href="https://github.com/luangrezende/agent-dashboard-ha#how-it-works">How it works</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/luangrezende/snes-gym"><img src="assets/snes-gym.jpg" alt="Twelve Donkey Kong Country emulators training at once, with attempts, steps per second and progress on top" width="100%"></a>
+      <a href="https://github.com/luangrezende/snes-gym"><img src="assets/snes-gym.gif" alt="A Donkey Kong Country agent choosing between walking and running, alongside its grayscale inputs, action probabilities and training curve" width="100%"></a>
       <h4><a href="https://github.com/luangrezende/snes-gym">SNES Gym</a></h4>
-      Neural networks that learn SNES games from the pixels alone with reinforcement learning, on a real emulator: a Donkey Kong Country level campaign and a Super Mario Kart rival you can race. Rewards change live while it trains. Python, PyTorch, .NET.<br>
-      <sub><a href="https://github.com/luangrezende/snes-gym#quick-start">Quick start</a> · <a href="https://github.com/luangrezende/snes-gym#how-it-works">How it works</a></sub>
+      A neural network learns to play Donkey Kong Country from pixels alone. The bars show its two most likely actions as it plays. The curve tracks progress over 4,952 training episodes.<br>
+      <sub><a href="https://github.com/luangrezende/snes-gym/blob/main/docs/images/training.png">Training screen</a> · <a href="https://github.com/luangrezende/snes-gym#quick-start">Quick start</a> · <a href="https://github.com/luangrezende/snes-gym#how-it-works">How it works</a></sub>
     </td>
   </tr>
   <tr>

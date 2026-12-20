@@ -14,45 +14,63 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/luangrezende/neural-network-circuit-game"><img src="assets/neural-network-circuit-game.gif" alt="80 cars learning to drive Interlagos" width="100%"></a>
-      <h4><a href="https://github.com/luangrezende/neural-network-circuit-game">neural-network-circuit-game</a></h4>
-      80 cars learn to drive Interlagos, or a track you draw, with a genetic algorithm and no deep-learning framework. Python and NumPy.<br>
-      <sub><a href="https://github.com/luangrezende/neural-network-circuit-game/releases/latest">Download for Windows</a> · <a href="https://youtu.be/ke1AmvCESNs">Video</a> · <a href="https://medium.com/@luangrezende/80-cars-learning-to-drive-without-backpropagation-1d2c3d0c6bf9">Article</a></sub>
+    <td width="37%" align="center" valign="middle">
+      <a href="https://github.com/luangrezende/neural-network-circuit-game"><img src="assets/neural-network-circuit-game.gif" alt="80 cars learning to drive Interlagos" width="192"></a>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://luangrezende.github.io/algorithm-visualizer/"><img src="assets/algorithm-visualizer.gif" alt="Six sorting algorithms rearrange bars, four searches solve the same maze, and four more sorts arrange colored rings" width="100%"></a>
-      <h4><a href="https://github.com/luangrezende/algorithm-visualizer">algorithm-visualizer</a></h4>
-      Watch 10 sorting algorithms race with bars and color wheels. Then compare how many cells A*, Dijkstra, BFS and Greedy Best-First visit to solve the same maze.<br>
+    <td valign="middle">
+      <strong><a href="https://github.com/luangrezende/neural-network-circuit-game">Neural Racing</a></strong><br>
+      Watch 80 cars learn to race at Interlagos or on a track you draw.<br>
+      <sub><a href="https://github.com/luangrezende/neural-network-circuit-game/releases/latest">Download</a> · <a href="https://youtu.be/ke1AmvCESNs">Video</a> · <a href="https://medium.com/@luangrezende/80-cars-learning-to-drive-without-backpropagation-1d2c3d0c6bf9">Article</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="37%" align="center" valign="middle">
+      <a href="https://luangrezende.github.io/algorithm-visualizer/"><img src="assets/algorithm-visualizer.gif" alt="Six sorting algorithms rearrange bars, four searches solve the same maze, and four more sorts arrange colored rings" width="192"></a>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://github.com/luangrezende/algorithm-visualizer">Algorithm Visualizer</a></strong><br>
+      Compare 10 sorting algorithms and four ways to find a path through a maze.<br>
       <sub><a href="https://luangrezende.github.io/algorithm-visualizer/">Live demo</a> · <a href="https://youtu.be/NqOF6sP0tV0">Video</a> · <a href="https://medium.com/@luangrezende/10-sorting-algorithms-in-a-fair-race-and-a-vs-dijkstra-in-a-maze-with-mud-1ff7893ae259">Article</a></sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/luangrezende/agent-dashboard-ha"><img src="assets/agent-dashboard-ha.png" alt="Claude Code and Codex usage limits, reset times and model effort in Home Assistant" width="100%"></a>
-      <h4><a href="https://github.com/luangrezende/agent-dashboard-ha">agent-dashboard-ha</a></h4>
-      A Home Assistant dashboard for Claude Code and Codex. See which models you're using, their reasoning effort and context usage, and when your limits reset. Node.js.<br>
-      <sub><a href="https://github.com/luangrezende/agent-dashboard-ha#quick-start">Quick start</a> · <a href="https://github.com/luangrezende/agent-dashboard-ha#how-it-works">How it works</a></sub>
+    <td width="37%" align="center" valign="middle">
+      <a href="https://github.com/luangrezende/agent-dashboard-ha"><img src="assets/agent-dashboard-ha.png" alt="Claude Code and Codex usage limits, reset times and model effort in Home Assistant" width="192"></a>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/luangrezende/snes-gym"><img src="assets/snes-gym.gif" alt="A Donkey Kong Country agent choosing between walking and running, alongside its grayscale inputs, action probabilities and training curve" width="100%"></a>
-      <h4><a href="https://github.com/luangrezende/snes-gym">SNES Gym</a></h4>
-      A neural network learns to play Donkey Kong Country from pixels alone. The bars show its two most likely actions as it plays. The curve tracks progress over 4,952 training episodes.<br>
-      <sub><a href="https://github.com/luangrezende/snes-gym/blob/main/docs/images/training.png">Training screen</a> · <a href="https://github.com/luangrezende/snes-gym#quick-start">Quick start</a> · <a href="https://github.com/luangrezende/snes-gym#how-it-works">How it works</a></sub>
+    <td valign="middle">
+      <strong><a href="https://github.com/luangrezende/agent-dashboard-ha">Agent Dashboard</a></strong><br>
+      Track Claude Code and Codex usage in Home Assistant.<br>
+      <sub><a href="https://github.com/luangrezende/agent-dashboard-ha#quick-start">Quick start</a> · <a href="https://github.com/luangrezende/agent-dashboard-ha#how-it-works">Guide</a></sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/luangrezende/pool-monitoring-ai-python"><img src="assets/poolguard.gif" alt="A man walks to a backyard pool and dives in; the pool zone turns red and the alarm turns on" width="100%"></a>
-      <h4><a href="https://github.com/luangrezende/pool-monitoring-ai-python">PoolGuard</a></h4>
-      A fixed camera watches a home pool and raises an alarm when a person or a dog gets into the water. YOLO, tested on real and synthetic footage. Python.<br>
+    <td width="37%" align="center" valign="middle">
+      <a href="https://github.com/luangrezende/snes-gym"><img src="assets/snes-gym.gif" alt="A Donkey Kong Country agent choosing between walking and running, alongside its grayscale inputs, action probabilities and training curve" width="192"></a>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://github.com/luangrezende/snes-gym">SNES Gym</a></strong><br>
+      Watch an AI learn to play Donkey Kong Country from pixels alone.<br>
+      <sub><a href="https://github.com/luangrezende/snes-gym/blob/main/docs/images/training.png">Training</a> · <a href="https://github.com/luangrezende/snes-gym#quick-start">Setup</a> · <a href="https://github.com/luangrezende/snes-gym#how-it-works">Guide</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="37%" align="center" valign="middle">
+      <a href="https://github.com/luangrezende/pool-monitoring-ai-python"><img src="assets/poolguard.gif" alt="A man walks to a backyard pool and dives in; the pool zone turns red and the alarm turns on" width="192"></a>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://github.com/luangrezende/pool-monitoring-ai-python">PoolGuard</a></strong><br>
+      Get an alert when a person or dog enters the pool.<br>
       <sub><a href="https://github.com/luangrezende/pool-monitoring-ai-python#quick-start">Quick start</a> · <a href="https://github.com/luangrezende/pool-monitoring-ai-python/blob/main/docs/testing.md">Test results</a></sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://luangrezende.github.io/piano-js/"><img src="assets/piano-js.png" alt="Browser piano keyboard" width="100%"></a>
-      <h4><a href="https://github.com/luangrezende/piano-js">piano-js</a></h4>
-      A piano in the browser with keyboard input, synthesized notes and songs played from JSON sheets. Plain JavaScript.<br>
-      <sub><a href="https://luangrezende.github.io/piano-js/">Play in the browser</a></sub>
+  </tr>
+  <tr>
+    <td width="37%" align="center" valign="middle">
+      <a href="https://luangrezende.github.io/piano-js/"><img src="assets/piano-js.png" alt="Browser piano keyboard" width="192"></a>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://github.com/luangrezende/piano-js">Piano JS</a></strong><br>
+      Play piano with your keyboard or load a song from a file.<br>
+      <sub><a href="https://luangrezende.github.io/piano-js/">Play online</a></sub>
     </td>
   </tr>
 </table>

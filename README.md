@@ -30,10 +30,10 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/luangrezende/overtune"><img src="assets/overtune.gif" alt="Overtune showing the dashboard, diagnostics, tweaks and disk health" width="100%"></a>
-      <h4><a href="https://github.com/luangrezende/overtune">overtune</a></h4>
-      Windows PC tuning tool: diagnoses errors and crashes, live monitor, performance and privacy tweaks, app removal, updates, disk health and cleanup with a local AI. C#.<br>
-      <sub><a href="https://github.com/luangrezende/overtune/releases/latest">Download for Windows</a></sub>
+      <a href="https://github.com/luangrezende/claude-code-ha"><img src="assets/claude-code-ha.png" alt="Claude Code and Codex usage limits, reset times and model effort in Home Assistant" width="100%"></a>
+      <h4><a href="https://github.com/luangrezende/claude-code-ha">claude-code-ha</a></h4>
+      A Home Assistant dashboard for Claude Code and Codex. See which models you're using, their reasoning effort and context usage, and when your limits reset. Node.js.<br>
+      <sub><a href="https://github.com/luangrezende/claude-code-ha#quick-start">Quick start</a> · <a href="https://github.com/luangrezende/claude-code-ha#how-it-works">How it works</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/luangrezende/snes-gym"><img src="assets/snes-gym.jpg" alt="Twelve Donkey Kong Country emulators training at once, with attempts, steps per second and progress on top" width="100%"></a>
